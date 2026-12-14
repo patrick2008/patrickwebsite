@@ -23,9 +23,24 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-I'm a forth-year Ph.D. candidate advised by Professor Kostas Bekris who runs the [PRACSYS Lab](https://pracsys.cs.rutgers.edu) at Rutgers University. During my masters I was advised by Professor Matei Ciocarlie who runs [ROAM Lab](https://roam.me.columbia.edu) at Columbia University. 
 
-My primary interest is in robotics including but not limited to tensegrity robots (a type of soft-rigid hybrid), robot vision, and robot learning. In addition to my work in robotics, I am collaborating with Professor Dimitris Metaxas who runs [CBIM](https://cbim-rutgers.github.io) on intraoral image generation. 
+<style>
+  /* Uniform publication preview size; keep in sync with _pages/publications.md */
+  .publications ol.bibliography li img.preview {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background-color: #fff;
+  }
+</style>
+
+I'm a fourth-year Ph.D. candidate advised by Professor Kostas Bekris, who runs the [PRACSYS Lab](https://pracsys.cs.rutgers.edu) at Rutgers University. During my master's, I was advised by Professor Matei Ciocarlie, who runs the [ROAM Lab](https://roam.me.columbia.edu) at Columbia University.
+
+My recent work uses foundation models for robot-camera calibration (multiple works in review). By leveraging large models, my work enables accurate zero-shot calibration of robot arms. This work is in collaboration with researchers at NVIDIA.
+
+I have extensive experience, both software and hardware, in tensegrity robots (a type of soft-rigid hybrid structure). Among my work in this domain was the first demonstration of closed-loop planning for real tensegrity robots. Many of my tensegrity works have been in collaboration with Professor Rebecca Kramer-Bottiglio at Princeton University and William Johnson, now an Assistant Professor at Swarthmore College.
+
+In addition to my work in robotics, I am collaborating with Professor Dimitris Metaxas, who runs [CBIM](https://cbim-rutgers.github.io), on intraoral image generation.
 
 
 

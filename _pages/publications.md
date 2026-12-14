@@ -9,6 +9,16 @@ nav_order: 2
 
 <!-- _pages/publications.md -->
 
+<style>
+  /* Uniform publication preview size; keep in sync with _pages/about.md */
+  .publications ol.bibliography li img.preview {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background-color: #fff;
+  }
+</style>
+
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}
